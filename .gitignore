@@ -1,0 +1,22 @@
+# Data files (too large for git)
+data/*.zip
+data/*.tif
+data/Week*/
+data/*.csv
+
+# Keep metadata CSVs tracked (everything else in data/*.csv is a generated
+# feature file, regenerable by re-running the notebooks, not source data)
+!data/BBBC021_v1_image.csv
+!data/BBBC021_v1_moa.csv
+!data/BBBC021_v1_compound.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
